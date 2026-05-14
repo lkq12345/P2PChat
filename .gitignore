@@ -1,0 +1,21 @@
+# Build outputs
+temp/
+bin/
+*.exe
+*.o
+Makefile
+Makefile.Release
+Makefile.Debug
+.qmake.stash
+
+# Qt Creator
+*.pro.user
+*.autosave
+ui_*.h
+
+# IDE
+.idea/
+.vscode/
+*.swp
+*.swo
+*~
